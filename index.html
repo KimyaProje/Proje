@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atom Yarıçapı & İyonlaşma Enerjisi</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0f1a;
+      color: #ffffff;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1e3c72, #2a5298);
+      padding: 24px 16px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+      margin-bottom: 6px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+
+    .intro {
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 28px;
+      color: #d0d6ff;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media(min-width: 700px) {
+      .cards {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .card {
+      background: #111932;
+      border: 2px solid transparent;
+      border-radius: 14px;
+      padding: 20px 16px;
+      text-align: center;
+      transition: all 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: #4a6cff;
+      transform: translateY(-4px);
+    }
+
+    .card h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 14px;
+      color: #cfd6ff;
+    }
+
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: #4a6cff;
+      color: white;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 12px;
+      color: #8892c9;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>QR Kodlu Akıllı Kimya Panosu</h1>
+  <p>Atom Yarıçapı ve İyonlaşma Enerjisi</p>
+</header>
+
+<main>
+
+  <div class="intro">
+    Bu sayfa, kimya panosu üzerinde yer alan QR kodların
+    yönlendirdiği ana merkezdir.<br />
+    Aşağıdaki başlıklara dokunarak konuları ayrıntılı ve etkileşimli
+    şekilde inceleyebilirsiniz.
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h2>Atom Yarıçapı</h2>
+      <p>
+        Atom yarıçapı nedir, periyodik tabloda nasıl değişir
+        ve neden artar ya da azalır?
+      </p>
+      <a href="qr1-atom-yaricapi.html">İncele</a>
+    </div>
+
+    <div class="card">
+      <h2>İyonlaşma Enerjisi</h2>
+      <p>
+        Bir atomdan elektron koparmak ne kadar zor?
+        İyonlaşma enerjisi kavramı animasyonlu anlatım.
+      </p>
+      <a href="qr2-iyonlasma-enerjisi.html">İncele</a>
+    </div>
+
+    <div class="card">
+      <h2>Neden Zıt Yönlü?</h2>
+      <p>
+        Atom yarıçapı ile iyonlaşma enerjisi neden
+        periyodik tabloda ters yönlü değişir?
+      </p>
+      <a href="qr3-zit-yonlu.html">İncele</a>
+    </div>
+
+  </div>
+
+</main>
+
+<footer>
+  Hazırlayan: ____________ &nbsp; | &nbsp; 9. Sınıf Kimya Projesi
+</footer>
+
+</body>
